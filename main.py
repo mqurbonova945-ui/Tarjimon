@@ -17,8 +17,6 @@ logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s",
 )
-
-
 async def main() -> None:
     if not BOT_TOKEN:
         raise ValueError("BOT_TOKEN is not set in .env file")
